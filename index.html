@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULÁRIO DE PESQUISA</title>
+  <link rel="stylesheet" href="formulário.css">
+</head>
+
+<body>
+    <h1 id="title"> PESQUISA DE SATISFAÇÃO </h1>
+    <p id="description">Queremos ouvir sua opnião para melhorar nossos serviços!</p><br>
+
+<form id="formulário-pesquisa">
+    <fieldset>
+        <br>
+<legend>Informações Pessoais</legend>
+<label for="nome" id="nome-label">Nome:</label>
+<input type="text" id="nome" placeholder="Insira seu nome" name="nome" required><br><br>
+
+<label for="email" id="email-label">email:</label>
+<input type="email" id="email" placeholder="Insira seu email" required><br><br>
+
+<label for="telefone" id="telefone-label">telefone:</label>
+<input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx" pattern="[0-9]{11}"
+maxlength="11" required><br><br>
+<br>
+    </fieldset>
+<br>
+
+<fieldset>
+<br>
+    <legend>Sua opnião</legend>
+    <label for="dropdown">Como você avalia sua satisfação geral?</label>
+<select name="mydropdown" id="dropdown">
+<option value="" disabled selected>escolha uma opção</option>
+<option value="muito-insatisfeito">muito insatisfeito(a)</option>
+<option value="insatisfeito">insatisfeito(a)</option>
+<option value="Neutro">Neutro(a)</option>
+<option value="satisfeito">satisfeito(a)</option>
+<option value="muito-satisfeito">muito satisfeito(a)</option>
+</select> <br> <br>
+<br>
+
+<label for="feedback">deixe seu feedback:</label>
+<textarea name="feedback" id="feedback" rows="5" placeholder="Escreva aqui sua ..."></textarea> <br>
+</fieldset>
+
+<br> 
+
+<!--
+<input type="radio" value="enviar" name="enviar"><br>
+
+<input type="radio" value="enviar" name="enviar"><br>
+
+
+<input type="checkbox" name="" id=""><br>
+<input type="checkbox" name="" id=""><br>
+-->
+
+
+<input type="submit" id="enviar" value="Enviar Respostas">
+
+    </form>
+
+
+
+
+
+
+
+</body>
+</html>
